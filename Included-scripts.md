@@ -1,13 +1,14 @@
 ### `amq_encode.sh`
 
-2-pass VP9 encoding with CRF 20. Generates output files named `720.webm`, `480.webm`, and `0.mp3`.
+2-pass VP9 encoding with CRF 20. Generates output files named `720.webm`, `480.webm`, `360.webm`, and `0.mp3`.
 You may need to specify additional video filters if your source file is inadequate.
 
 Options:
 
 - `-vf`: will prepend your desired filters before the `scale` and `setsar` filters
 - `-crf`: will override the default CRF of 20
-- any other ffmpeg options should also get passed if specified
+- `-skip`: will skip encoding a resolution. Valid options are `720`, `480`, `360`, `0`. Can have multiple `-skip` options to skip a bunch of resolutions.
+- any other ffmpeg options should also get passed through if specified
 
 Outputs to directory `./source/`
 

@@ -11,11 +11,4 @@
 
 ## Installing
 
-Probably the easiest way to do this would be to put the scripts in a folder under your home folder (e.g. `/home/amq_scripts/`), then do:
-
-```bash
-sudo install /home/amq_scripts/*.sh /usr/local/bin/
-```
-
-You should be able to run the scripts from any directory after doing that.
-Make sure all the scripts are in the same folder as several of them depend on each other.
+Download all the scripts somewhere (doesn't matter where), then run the `install.sh` script, which will copy them to `/usr/local/bin`. You should be able to run the scripts from any directory after doing that.

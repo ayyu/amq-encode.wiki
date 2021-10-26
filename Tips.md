@@ -14,11 +14,15 @@ Fixing 3:2 pulldown, 30 FPS > 24 FPS
 
 If your source file is 29.97 fps and has a duplicated frame once every 6 frames, you can fix it in your encode by adding the following argument to your encode command:
 
+```bash
 -vf "fps=30000/1001,fieldmatch,decimate"
+```
 
 If you require deinterlacing as well, do this instead:
 
+```bash
 -vf "fps=30000/1001,fieldmatch,yadif,decimate"
+```
 
 See this Wikipedia entry if you're a nerd.
 
